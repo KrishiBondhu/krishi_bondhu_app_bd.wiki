@@ -9,8 +9,8 @@
 - Today: Will work on Implementing Pest_Control(AI_ChatBot).
 - Blocker : No.
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
-- Yesterday:Finalized and verified the class diagram.
-- Today:Will present and explain class relationships.
+- Yesterday:Worked on user login and signup feature
+- Today:will work on buy and sell feature
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
