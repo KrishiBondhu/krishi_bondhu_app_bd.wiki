@@ -20,10 +20,10 @@
 - Blockers: No blockers, all good.
 
 ### 👤 Md Jubaer (Database Engineer)
-- Yesterday: Working on the diagram
-- Today:Activity diagram complete
+- Yesterday: Working on the Expert_advice
+- Today:Added some features.These are Submit problem,Pending Response,Expert Response And Call
 
-- Blocker: None   
+- Blocker: yes.Its complicated to pull request from vs code to github.  
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
 - Yesterday: Studied about Coding Standards 
