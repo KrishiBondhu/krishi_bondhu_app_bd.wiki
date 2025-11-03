@@ -10,9 +10,9 @@
 - Blocker : Faced many problems with Gemini API, Krishi_Batayon API and Dependencies.
 
 ### 👤 Md Fardullah (Mobile App Developer & Tester)
-- Yesterday:Finalized and verified the class diagram.
-- Today:Will present and explain class relationships.
-- Blocker: None 
+- Yesterday: worked on buy and sell feature
+- Today:still working on buy and sell feature
+- Blocker:storying image in firebase
 
 ### 👤 Md. Ibrahim (Backend Engineer)
 - Yesterday: I built the backend Cloud Function and designed the Firestore database for the weather feature.
