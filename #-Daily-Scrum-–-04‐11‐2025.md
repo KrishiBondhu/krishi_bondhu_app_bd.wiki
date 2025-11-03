@@ -24,7 +24,7 @@
 - Yesterday: Working on the Expert_advice
 - Today:Added some features.These are Submit problem,Pending Response,Expert Response And Call
 
-- Blocker: yes.Its complicated to push from vs code to github.  
+- Blocker: yes.Its complicated to push from vs code to github,Also i made a mistake.I accidentally pushed to the main branch instead of my branch.Later, to restore the main file to its original state, everything had to be reverted, which wasted a lot of time.All my previous codes have been deleted and I need to re-code them.  
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
 - Yesterday: Studied about Coding Standards 
