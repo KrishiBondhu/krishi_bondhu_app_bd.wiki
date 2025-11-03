@@ -14,9 +14,10 @@
 - Blocker: None 
 
 ### 👤 Md. Ibrahim (Backend Engineer)
-- Yesterday: Worked on the User Management (Login) module
-- Today: Implementing the Dashboard module and integrating it with the login system
-- Blocker: Waiting for front-end interface details 
+- Yesterday: I built the backend Cloud Function and designed the Firestore database for the weather feature.
+- Today: I'm focusing on local setup. I'll be cleaning up some existing Dart code (refactoring) and making sure my project   
+         environment is fully configured before I connect the new function.
+- Blockers: No blockers, all good.
 
 ### 👤 Md Jubaer (Database Engineer)
 - Yesterday: Working on the diagram
