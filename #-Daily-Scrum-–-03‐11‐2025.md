@@ -26,9 +26,9 @@
 - Blocker: yes.Its complicated to push from vs code to github.  
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
-- Yesterday: Studied about Coding Standards 
-- Today: Will work on it 
-- Blocker: None 
+- Yesterday: Worked on Blog feature 
+- Today: Will work on 
+- Blocker: Yes, it's not so easy to push from VS Code to GitHub
 
 ---
 
