@@ -24,7 +24,7 @@
 - Blocker: None   
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
-- Yesterday: Studied about Coding Standards 
+- Yesterday: Studied the diagram
 - Today: Will work on it 
 - Blocker: None 
 
