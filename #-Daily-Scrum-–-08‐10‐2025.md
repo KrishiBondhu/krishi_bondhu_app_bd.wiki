@@ -27,7 +27,7 @@
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
 - Yesterday: Working on the diagram
-- Today: Use case diagram complete 
+- Today: Working on Splash Screen
 - Blocker: None 
 
 ---
