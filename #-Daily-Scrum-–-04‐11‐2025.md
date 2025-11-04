@@ -15,9 +15,8 @@
 - Blocker:storying image in firebase
 
 ### 👤 Md. Ibrahim (Backend Engineer)
-- Yesterday: I built the backend Cloud Function and designed the Firestore database for the weather feature.
-- Today: I'm focusing on local setup. I'll be cleaning up some existing Dart code (refactoring) and making sure my project   
-         environment is fully configured before I connect the new function.
+- Yesterday:I was focusing on local setup. I'll be cleaning up some existing Dart code (refactoring) and making sure my project.
+- Today : I am built in basic navigation and weather screen  
 - Blockers: No blockers, all good.
 
 ### 👤 Md Jubaer (Database Engineer)
