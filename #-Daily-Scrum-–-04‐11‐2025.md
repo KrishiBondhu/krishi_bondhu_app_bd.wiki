@@ -27,9 +27,9 @@
 - Blocker: yes.Its complicated to push from vs code to github,Also i made a mistake.I accidentally pushed to the main branch instead of my branch.Later, to restore the main file to its original state, everything had to be reverted, which wasted a lot of time.All my previous codes have been deleted and I need to re-code them.  
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
-- Yesterday: Studied about Coding Standards 
-- Today: Will work on it 
-- Blocker: None 
+- Yesterday: Worked on Blog feature 
+- Today: still working on Blog feature.Added some features
+- Blocker: Faced many problems with Krishi_Batayon API
 
 ---
 
