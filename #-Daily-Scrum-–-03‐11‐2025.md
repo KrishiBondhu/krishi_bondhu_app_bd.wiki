@@ -27,7 +27,7 @@
 
 ### 👤 Shariful Islam Sakib (Research & Documentation)
 - Yesterday: Worked on Blog feature 
-- Today: Will work on 
+- Today: Will work on Blog feature
 - Blocker: Yes, it's not so easy to push from VS Code to GitHub
 
 ---
